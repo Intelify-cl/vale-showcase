@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0E27"/>
+      <stop offset="1" stop-color="#0B1437"/>
+    </linearGradient>
+    <marker id="arr2" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#4C5C9E"/>
+    </marker>
+  </defs>
+  <rect width="1120" height="560" fill="url(#bg2)"/>
+  <text x="48" y="54" fill="#E6EAF5" font-size="26" font-weight="700">Motor de Seguimiento</text>
+  <text x="48" y="80" fill="#8FA0CC" font-size="15">Ningún lead se cae. Plantillas aprobadas, cadencia inteligente y diseño "envía → luego confirma".</text>
+
+  <!-- pipeline boxes -->
+  <g font-size="13" text-anchor="middle">
+    <rect x="40" y="120" width="150" height="70" rx="10" fill="#10183A" stroke="#3B82F6"/>
+    <text x="115" y="150" fill="#E6EAF5" font-weight="600">Cron 10 min</text>
+    <text x="115" y="170" fill="#8FA0CC" font-size="11">dispara revisión</text>
+
+    <rect x="220" y="110" width="180" height="90" rx="10" fill="#10183A" stroke="#3B82F6"/>
+    <text x="310" y="138" fill="#E6EAF5" font-weight="600">Lectura de tareas</text>
+    <text x="310" y="158" fill="#8FA0CC" font-size="11">vencidas + elegibles</text>
+    <text x="310" y="176" fill="#8FA0CC" font-size="11">candado horario hábil</text>
+
+    <rect x="430" y="110" width="170" height="90" rx="10" fill="#10183A" stroke="#8B5CF6"/>
+    <text x="515" y="138" fill="#E6EAF5" font-weight="600">Decisión</text>
+    <text x="515" y="158" fill="#8FA0CC" font-size="11">cancelar · plantilla</text>
+    <text x="515" y="176" fill="#8FA0CC" font-size="11">· texto</text>
+
+    <rect x="630" y="110" width="170" height="90" rx="10" fill="#10183A" stroke="#22D3EE"/>
+    <text x="715" y="138" fill="#E6EAF5" font-weight="600">Envío WhatsApp</text>
+    <text x="715" y="158" fill="#8FA0CC" font-size="11">plantilla HSM aprobada</text>
+    <text x="715" y="176" fill="#8FA0CC" font-size="11">Graph API</text>
+
+    <rect x="830" y="80" width="240" height="60" rx="10" fill="#10183A" stroke="#34D399"/>
+    <text x="950" y="106" fill="#E6EAF5" font-weight="600">Commit ✓</text>
+    <text x="950" y="124" fill="#8FA0CC" font-size="11">log + agenda el siguiente toque</text>
+
+    <rect x="830" y="168" width="240" height="56" rx="10" fill="#10183A" stroke="#F87171"/>
+    <text x="950" y="192" fill="#E6EAF5" font-weight="600">Fallo → alerta</text>
+    <text x="950" y="210" fill="#8FA0CC" font-size="11">marca y avisa al humano</text>
+  </g>
+
+  <g stroke="#4C5C9E" stroke-width="2" fill="none" marker-end="url(#arr2)">
+    <path d="M192 155 H216"/>
+    <path d="M402 155 H426"/>
+    <path d="M602 155 H626"/>
+    <path d="M802 145 C 815 130, 818 118, 826 112"/>
+    <path d="M802 170 C 815 185, 818 192, 826 196"/>
+  </g>
+  <text x="612" y="232" fill="#6E7CAE" font-size="11" text-anchor="middle">no envía si el lead respondió, pidió no contacto o el deal se cerró</text>
+
+  <!-- cadence timeline -->
+  <text x="48" y="300" fill="#6E7CAE" font-size="12" letter-spacing="2">CADENCIA · SE DETIENE APENAS EL LEAD RESPONDE</text>
+  <line x1="80" y1="360" x2="1040" y2="360" stroke="#2A3566" stroke-width="2"/>
+  <g text-anchor="middle">
+    <circle cx="180" cy="360" r="9" fill="#3B82F6"/>
+    <text x="180" y="402" fill="#E6EAF5" font-size="14" font-weight="600">Día 1</text>
+    <text x="180" y="422" fill="#8FA0CC" font-size="11">primer toque</text>
+
+    <circle cx="430" cy="360" r="9" fill="#6366F1"/>
+    <text x="430" y="402" fill="#E6EAF5" font-size="14" font-weight="600">Día 2</text>
+    <text x="430" y="422" fill="#8FA0CC" font-size="11">recordatorio con valor</text>
+
+    <circle cx="680" cy="360" r="9" fill="#8B5CF6"/>
+    <text x="680" y="402" fill="#E6EAF5" font-size="14" font-weight="600">Día 3</text>
+    <text x="680" y="422" fill="#8FA0CC" font-size="11">cierre suave</text>
+
+    <circle cx="940" cy="360" r="9" fill="#F5B43C"/>
+    <text x="940" y="402" fill="#E6EAF5" font-size="14" font-weight="600">Día 7</text>
+    <text x="940" y="422" fill="#8FA0CC" font-size="11">reactivación</text>
+  </g>
+
+  <!-- properties -->
+  <g font-size="13">
+    <rect x="40" y="468" width="330" height="56" rx="10" fill="#0E1535" stroke="#2A3566"/>
+    <text x="60" y="492" fill="#D7DEF5">Horario hábil L–V 9–18</text>
+    <text x="60" y="512" fill="#8FA0CC" font-size="11">zona America/Santiago · nunca fuera de hora</text>
+
+    <rect x="395" y="468" width="330" height="56" rx="10" fill="#0E1535" stroke="#2A3566"/>
+    <text x="415" y="492" fill="#D7DEF5">Ventana 24 h respetada</text>
+    <text x="415" y="512" fill="#8FA0CC" font-size="11">solo plantillas aprobadas fuera de ventana</text>
+
+    <rect x="750" y="468" width="330" height="56" rx="10" fill="#0E1535" stroke="#2A3566"/>
+    <text x="770" y="492" fill="#D7DEF5">Logs · reintentos · alerta</text>
+    <text x="770" y="512" fill="#8FA0CC" font-size="11">cada envío queda registrado y medido</text>
+  </g>
+</svg>

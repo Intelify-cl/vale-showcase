@@ -1,0 +1,9 @@
+# Showcase público — aquí NUNCA debe entrar nada sensible
+.env
+.env.*
+*.key
+*.pem
+secrets/
+.DS_Store
+node_modules/
+*.log
